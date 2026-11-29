@@ -1,0 +1,55 @@
+@keyframes floatNote {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(6deg);
+  }
+}
+
+@keyframes pulseDot {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0.75;
+  }
+}
+
+@keyframes monitorGlow {
+  0%,
+  100% {
+    opacity: 0.92;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.anim-float-note {
+  animation: floatNote 3.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.hero-owner-dot {
+  animation: pulseDot 2.4s ease-in-out infinite;
+}
+
+.monitor-screen-glow {
+  animation: monitorGlow 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-float-note,
+  .hero-owner-dot,
+  .monitor-screen-glow,
+  .mood-particle,
+  .thought-typing-dots i {
+    animation: none !important;
+  }
+}
